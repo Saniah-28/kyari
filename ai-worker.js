@@ -2,7 +2,7 @@
 // Paste this whole file into your Worker in the Cloudflare dashboard. See SETUP-AI.md.
 
 const ALLOWED_ORIGINS = [
-  "https://kyari.github.io", // <-- change to your GitHub Pages address (no /kyari at the end)
+  "https://saniah-28.github.io/", // <-- change to your GitHub Pages address (no /kyari at the end)
 ];
 const MODEL = "@cf/meta/llama-3.1-8b-instruct";
 const hits = new Map(); // simple per-visitor limit: 12 questions per 10 minutes
